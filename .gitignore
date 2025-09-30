@@ -1,0 +1,12 @@
+# Build outputs
+*.stl
+*.3mf
+
+# Temporary files
+temp_3mf/
+test-positions.echo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
